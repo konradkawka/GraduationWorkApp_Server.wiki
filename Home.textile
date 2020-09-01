@@ -1,4 +1,4 @@
-## Welcome to the AppObrona_Server wiki!
+**Welcome to the AppObrona_Server wiki!**
 
 ///////////////////////////////
 
@@ -11,7 +11,7 @@ USE `klienciObronaTest`;
 DROP TABLE IF EXISTS `employees`;
 
 CREATE TABLE `employees` (
-	`id_employee` int not null auto_increment,
+    `id_employee` int not null auto_increment,
     `first_name` varchar(40) not null default "",
     `last_name` varchar(40) not null default "",
     `status` varchar(40) not null default "",
