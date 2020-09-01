@@ -1,8 +1,8 @@
-Welcome to the AppObrona_Server wiki!
+## Welcome to the AppObrona_Server wiki!
 
 ///////////////////////////////
 
-Useful MySQL code:
+**Useful MySQL code:**
 
 CREATE DATABASE IF NOT EXISTS `klienciObronaTest`;
 
