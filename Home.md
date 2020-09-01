@@ -54,4 +54,3 @@ insert into customers values ('200','Marcin','Stary','Kraków','Grocka','00-222'
 insert into customers values (null,'Marcin','Stary','Kraków','Grocka','00-222','400400400','1111122222', now());
 insert into customers values (null,'Piotr','Stary', default ,'Grocka','00-222','400400400','1111122222', now());
 insert into customers values (null,'Wojtek','Stary','Kraków',null,'00-222','400400400','1111122222', now());
-select * from customers;
